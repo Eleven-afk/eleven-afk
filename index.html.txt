@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eleven Store</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(135deg,#0f0f0f,#1a1a1a);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 25px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #00ffcc;
+}
+
+.sub {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product {
+    background: #1f1f1f;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+}
+
+.product h2 {
+    color: #00ffcc;
+}
+
+.price {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    background: #25D366;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    background: #111;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>🔥 Eleven Store</header>
+<div class="sub">أفضل متجر لمنتجات Steal a Brainrot</div>
+
+<div class="container">
+
+<div class="product">
+    <h2>🎮 حسابات Steal a Brainrot</h2>
+    <p>حسابات قوية + عناصر نادرة</p>
+    <p class="price">10 - 50 ريال</p>
+    <button onclick="order('حساب Steal a Brainrot')">اطلب عبر واتساب</button>
+</div>
+
+<div class="product">
+    <h2>⚡ Boost داخل اللعبة</h2>
+    <p>رفع مستوى + جمع موارد</p>
+    <p class="price">حسب الطلب</p>
+    <button onclick="order('Boost داخل اللعبة')">اطلب عبر واتساب</button>
+</div>
+
+</div>
+
+<footer>© 2026 Eleven Store</footer>
+
+<script>
+let phone = "9665XXXXXXXX"; // حط رقمك هنا
+
+function order(product){
+    let url = `https://wa.me/${phone}?text=مرحباً، أبغى أطلب: ${product}`;
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
